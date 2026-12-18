@@ -33,7 +33,7 @@ RUN bundle install && \
   bundle exec bootsnap precompile --gemfile
 
 ARG NVM_VERSION=0.39.5
-ARG NODE_VERSION=20.10.0
+ARG NODE_VERSION=26.15.1
 ARG YARN_VERSION=1.22.21
 
 # nodejs via nvm
