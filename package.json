@@ -25,13 +25,13 @@
   },
   "version": "0.1.0",
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/compiler-dom": "^3.5.47",
     "@vue/test-utils": "^2.6.0",
     "happy-dom": "^21.0.4",
     "prettier": "3.6.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vite-plugin-ruby": "^5.2.6",
     "vitest": "^5.1.2"
   },
